@@ -45,6 +45,7 @@ let bot3: Sprite = null
 let projectile: Sprite = null
 let mySprite: Sprite = null
 music.play(music.melodyPlayable(music.powerUp), music.PlaybackMode.UntilDone)
+music.play(music.melodyPlayable(music.beamUp), music.PlaybackMode.UntilDone)
 let walkFramesRight = [img`
     . . . . . . . . . . . . . . . . 
     . . . . . f f f f f f . . . . . 
@@ -319,7 +320,7 @@ mySprite = sprites.create(img`
 controller.moveSprite(mySprite)
 scene.cameraFollowSprite(mySprite)
 tiles.setCurrentTilemap(tilemap`level2`)
-game.onUpdateInterval(2000, function () {
+game.onUpdateInterval(6700, function () {
     bot3 = sprites.create(img`
         ........................
         ........................
@@ -775,7 +776,9 @@ game.onUpdateInterval(2000, function () {
     bot3.follow(mySprite, 40)
 })
 forever(function () {
-    music.play(music.melodyPlayable(music.footstep), music.PlaybackMode.LoopingInBackground)
+    music.setVolume(255)
+    pause(350)
+    music.play(music.melodyPlayable(music.footstep), music.PlaybackMode.UntilDone)
 })
 game.onUpdateInterval(150, function () {
     if (mySprite.vx > 0) {
