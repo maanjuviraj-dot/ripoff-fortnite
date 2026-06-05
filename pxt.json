@@ -7,7 +7,9 @@
         "arcade-background-scroll": "github:microsoft/arcade-background-scroll#v0.1.2",
         "color-coded-tilemap": "*",
         "mouse": "*",
-        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2"
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0",
+        "pxt-button-combos": "github:jwunderl/pxt-button-combos#v0.0.24"
     },
     "files": [
         "main.blocks",
@@ -22,7 +24,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.0.14",
+        "target": "4.1.4",
         "targetId": "arcade"
     },
     "supportedTargets": [
