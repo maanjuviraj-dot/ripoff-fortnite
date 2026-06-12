@@ -31,10 +31,10 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (player2, bot) {
     scene.cameraShake(4, 500)
 })
 sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (bullet, bot2) {
-    music.play(music.melodyPlayable(music.powerUp), music.PlaybackMode.UntilDone)
     bullet.destroy()
     bot2.destroy(effects.fire, 100)
     info.changeScoreBy(1)
+    music.play(music.melodyPlayable(music.powerUp), music.PlaybackMode.UntilDone)
 })
 let frame = 0
 let BOTWALKRIGht: Image[] = []
@@ -320,7 +320,7 @@ mySprite = sprites.create(img`
 controller.moveSprite(mySprite)
 scene.cameraFollowSprite(mySprite)
 tiles.setCurrentTilemap(tilemap`level2`)
-game.onUpdateInterval(6700, function () {
+game.onUpdateInterval(5000, function () {
     bot3 = sprites.create(img`
         ........................
         ........................
